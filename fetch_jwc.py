@@ -326,6 +326,59 @@ def build_title(slot_label, new_items, recent):
     return prefix + head
 
 
+def build_combined_title(slot_label, new_items, sjcx_new, recent):
+    """教务处与实践创新系统共用一条微信推送，避免额外占用 Server酱额度。"""
+    total = len(new_items) + len(sjcx_new)
+    if not total:
+        prefix = "教务+实践%s：无新增｜" % slot_label
+        head = short_name(recent[0]["title"]) if recent else ""
+    else:
+        prefix = "教务+实践%s：%d条｜" % (slot_label, total)
+        ordered = sorted(new_items, key=lambda x: 0 if is_relevant(x) else 1)
+        names = []
+        for item in ordered + sjcx_new:
+            name = short_name(item["title"])
+            if name and name not in names:
+                names.append(name)
+            if len(names) >= 3:
+                break
+        head = ""
+        for name in names:
+            candidate = name if not head else head + "、" + name
+            if len(candidate) > 19:
+                if not head:
+                    head = candidate[:18] + "…"
+                break
+            head = candidate
+    budget = 32 - len(prefix)
+    if budget <= 0:
+        return prefix[:32]
+    if len(head) > budget:
+        head = head[:budget - 1] + "…"
+    return prefix + head
+
+
+def build_sjcx_section(new_items, first_run, total, error=None):
+    lines = ["## 本科生实践创新系统", ""]
+    if error:
+        lines += ["⚠️ 公开竞赛条目抓取失败：%s" % error, ""]
+    if first_run:
+        lines += ["**首次运行：已建立实践创新系统基线。**本次不列出历史条目。", ""]
+    elif new_items:
+        for item in sorted(new_items, key=lambda x: x["published_at"], reverse=True):
+            lines += [
+                "- ⭐ **%s**（实践创新系统｜%s｜%s）%s  %s"
+                % (item["title"], item["grade"], item["date"], NL, item["url"]),
+                "",
+            ]
+        lines += ["实践创新系统新增或状态变化 **%d** 条。" % len(new_items), ""]
+    elif not error:
+        lines += ["**实践创新系统本次没有新增或状态变化。**", ""]
+    if total is not None:
+        lines += ["公开竞赛条目共 **%d** 条；个人项目与学分认定需登录查看。" % total, ""]
+    return join_lines(lines)
+
+
 def build_report(new_items, quiet_first_run, total_scanned, recent=None):
     now = now_cn()
     _slot_key, slot = slot_of(now)
@@ -465,6 +518,7 @@ def main():
     no_push = "--no-push" in argv
     dry = "--dry" in argv
     no_vault = "--no-vault" in argv
+    with_sjcx = "--sjcx" in argv
     out_path = None
     if "--out" in argv:
         out_path = argv[argv.index("--out") + 1]
@@ -517,6 +571,49 @@ def main():
         log("基线已更新: 已记录 %d 条历史条目。" % len(seen))
         return 0
 
+    sjcx_new, sjcx_total, sjcx_first_run, sjcx_error = [], None, False, None
+    if with_sjcx:
+        try:
+            import fetch_sjcx as sjcx
+
+            sjcx_state = sjcx.load_state()
+            sjcx_seen = sjcx_state.get("seen", {})
+            sjcx_first_run = not sjcx_seen
+            records, sjcx_total = sjcx.fetch_all()
+            sjcx_items = []
+            for raw in records:
+                if raw.get("competitionId") is not None:
+                    sjcx_items.append(sjcx.normalize(raw))
+            sjcx_unique = {}
+            for item in sjcx_items:
+                sjcx_unique[sjcx.item_key(item)] = item
+            sjcx_items = list(sjcx_unique.values())
+            if not sjcx_first_run:
+                sjcx_new = [
+                    item for item in sjcx_items
+                    if sjcx.item_key(item) not in sjcx_seen
+                ]
+            for item in sjcx_items:
+                sjcx_seen[sjcx.item_key(item)] = {
+                    "id": item["id"],
+                    "title": item["title"],
+                    "date": item["date"],
+                    "published_at": item["published_at"],
+                    "grade": item["grade"],
+                    "status": item["status"],
+                    "url": item["url"],
+                }
+            sjcx_state["seen"] = sjcx_seen
+            sjcx_state["last_run"] = now_cn().strftime("%Y-%m-%d %H:%M:%S")
+            sjcx_state["records"] = sjcx_total
+            if not dry:
+                sjcx.save_state(sjcx_state)
+            log("实践创新系统: 公开竞赛条目 %d 条, 新增/变化 %d 条"
+                % (len(sjcx_items), len(sjcx_new)))
+        except Exception as e:  # noqa: BLE001
+            sjcx_error = str(e)
+            log("实践创新系统抓取失败: %s" % sjcx_error)
+
     # 最近发布的条目（本次无新增时也列几条，让人知道监控还活着）
     recent, _rk = [], set()
     for i in sorted(all_items, key=lambda x: x["date"] or "", reverse=True):
@@ -529,6 +626,9 @@ def main():
             break
 
     report = build_report(new_items, first_run, ok_columns, recent)
+    if with_sjcx:
+        report += NL + "---" + NL + NL + build_sjcx_section(
+            sjcx_new, sjcx_first_run, sjcx_total, sjcx_error)
     if errors:
         report += NL + "⚠️ %d 个栏目抓取失败，下次会自动重试。" % len(errors) + NL
     if not (dry or first_run):
@@ -546,7 +646,11 @@ def main():
         if today_key in sent_slots:
             log("本时段（%s）已经推送过，跳过。" % today_key)
         else:
-            res = push_message(build_title(slot_label, new_items, recent), report)
+            if with_sjcx:
+                title = build_combined_title(slot_label, new_items, sjcx_new, recent)
+            else:
+                title = build_title(slot_label, new_items, recent)
+            res = push_message(title, report)
             log(res)
             if not (res.startswith("推送失败") or res.startswith("未配置")):
                 sent_slots[today_key] = now_cn().strftime("%H:%M")
