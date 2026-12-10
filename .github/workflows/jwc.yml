@@ -50,25 +50,25 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 检查教务处并推送
+      - name: 检查教务处与实践创新系统并推送
         if: ${{ !inputs.test_push }}
         env:
           JWC_PUSH_CHANNEL: serverchan
           JWC_PUSH_TOKEN: ${{ secrets.JWC_PUSH_TOKEN }}
-        run: python fetch_jwc.py --no-vault --out briefing.md
+        run: python fetch_jwc.py --sjcx --no-vault --out briefing.md
 
       - name: 强制测试推送（手动触发）
         if: ${{ inputs.test_push }}
         env:
           JWC_PUSH_CHANNEL: serverchan
           JWC_PUSH_TOKEN: ${{ secrets.JWC_PUSH_TOKEN }}
-        run: python fetch_jwc.py --days 1 --no-vault --out briefing.md
+        run: python fetch_jwc.py --days 1 --sjcx --no-vault --out briefing.md
 
       - name: 保存状态（同时避免 GitHub 因长期无活动停掉定时任务）
         run: |
           git config user.name "jwc-bot"
           git config user.email "jwc-bot@users.noreply.github.com"
-          git add state.json
+          git add state.json sjcx_state.json
           if ! git diff --cached --quiet; then
             git commit -m "state update $(date -u +%Y-%m-%d_%H:%MZ)"
             git push
