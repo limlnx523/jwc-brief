@@ -1,0 +1,1617 @@
+{
+  "last_run": "2026-12-10 12:58:34",
+  "records": 177,
+  "seen": {
+    "103|第一届浙江师范大学机械工程创新创意大赛|2024-06-17 20:18:28|999": {
+      "date": "2024-06-17",
+      "grade": "校级",
+      "id": 103,
+      "published_at": "2024-06-17 20:18:28",
+      "status": 999,
+      "title": "第一届浙江师范大学机械工程创新创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=103"
+    },
+    "117|“大唐杯”浙江省大学生新一代信息通信技术大赛|2024-08-28 18:08:34|999": {
+      "date": "2024-08-28",
+      "grade": "省级",
+      "id": 117,
+      "published_at": "2024-08-28 18:08:34",
+      "status": 999,
+      "title": "“大唐杯”浙江省大学生新一代信息通信技术大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=117"
+    },
+    "118|“大唐杯”浙江师范大学新一代信息通信技术大赛|2025-12-28 21:41:28|999": {
+      "date": "2025-12-28",
+      "grade": "校级",
+      "id": 118,
+      "published_at": "2025-12-28 21:41:28",
+      "status": 999,
+      "title": "“大唐杯”浙江师范大学新一代信息通信技术大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=118"
+    },
+    "1263|浙江师范大学电子设计竞赛|2025-03-24 22:04:01|999": {
+      "date": "2025-03-24",
+      "grade": "校级",
+      "id": 1263,
+      "published_at": "2025-03-24 22:04:01",
+      "status": 999,
+      "title": "浙江师范大学电子设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1263"
+    },
+    "1272|浙江师范大学第二十届结构设计竞赛|2025-02-19 16:59:54|999": {
+      "date": "2025-02-19",
+      "grade": "校级",
+      "id": 1272,
+      "published_at": "2025-02-19 16:59:54",
+      "status": 999,
+      "title": "浙江师范大学第二十届结构设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1272"
+    },
+    "1275|浙江师范大学大学生广告艺术大赛|2025-05-23 21:20:05|999": {
+      "date": "2025-05-23",
+      "grade": "校级",
+      "id": 1275,
+      "published_at": "2025-05-23 21:20:05",
+      "status": 999,
+      "title": "浙江师范大学大学生广告艺术大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1275"
+    },
+    "1278|第十二届浙江师范大学智能汽车竞赛|2025-03-07 21:38:43|999": {
+      "date": "2025-03-07",
+      "grade": "校级",
+      "id": 1278,
+      "published_at": "2025-03-07 21:38:43",
+      "status": 999,
+      "title": "第十二届浙江师范大学智能汽车竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1278"
+    },
+    "1281|浙江师范大学电子商务“创新、创意及创业”挑战赛|2025-11-18 22:27:14|999": {
+      "date": "2025-11-18",
+      "grade": "校级",
+      "id": 1281,
+      "published_at": "2025-11-18 22:27:14",
+      "status": 999,
+      "title": "浙江师范大学电子商务“创新、创意及创业”挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1281"
+    },
+    "1293|两岸新锐设计竞赛·华灿奖浙江师范大学校赛|2025-07-23 19:37:48|999": {
+      "date": "2025-07-23",
+      "grade": "校级",
+      "id": 1293,
+      "published_at": "2025-07-23 19:37:48",
+      "status": 999,
+      "title": "两岸新锐设计竞赛·华灿奖浙江师范大学校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1293"
+    },
+    "1298|浙江省大学生化工设计竞赛|2025-08-26 16:47:46|999": {
+      "date": "2025-08-26",
+      "grade": "省级",
+      "id": 1298,
+      "published_at": "2025-08-26 16:47:46",
+      "status": 999,
+      "title": "浙江省大学生化工设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1298"
+    },
+    "129|浙江省大学生物理实验与科技创新竞赛|2024-10-27 21:06:24|999": {
+      "date": "2024-10-27",
+      "grade": "省级",
+      "id": 129,
+      "published_at": "2024-10-27 21:06:24",
+      "status": 999,
+      "title": "浙江省大学生物理实验与科技创新竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=129"
+    },
+    "1305|浙江师范大学先进成图技术与产品信息建模创新大赛|2025-04-10 19:26:10|999": {
+      "date": "2025-04-10",
+      "grade": "校级",
+      "id": 1305,
+      "published_at": "2025-04-10 19:26:10",
+      "status": 999,
+      "title": "浙江师范大学先进成图技术与产品信息建模创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1305"
+    },
+    "130|浙江师范大学物理实验与科技创新竞赛|2024-08-19 19:57:20|999": {
+      "date": "2024-08-19",
+      "grade": "校级",
+      "id": 130,
+      "published_at": "2024-08-19 19:57:20",
+      "status": 999,
+      "title": "浙江师范大学物理实验与科技创新竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=130"
+    },
+    "1314|浙江师范大学服务外包创新创业大赛|2025-09-16 09:04:34|999": {
+      "date": "2025-09-16",
+      "grade": "校级",
+      "id": 1314,
+      "published_at": "2025-09-16 09:04:34",
+      "status": 999,
+      "title": "浙江师范大学服务外包创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1314"
+    },
+    "1317|浙江省大学生计算机设计大赛|2025-05-06 14:23:26|999": {
+      "date": "2025-05-06",
+      "grade": "省级",
+      "id": 1317,
+      "published_at": "2025-05-06 14:23:26",
+      "status": 999,
+      "title": "浙江省大学生计算机设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1317"
+    },
+    "1318|浙江师范大学计算机设计大赛|2025-02-26 12:46:57|999": {
+      "date": "2025-02-26",
+      "grade": "校级",
+      "id": 1318,
+      "published_at": "2025-02-26 12:46:57",
+      "status": 999,
+      "title": "浙江师范大学计算机设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1318"
+    },
+    "1330|浙江师范大学第十三届光电设计竞赛|2025-03-21 21:39:21|999": {
+      "date": "2025-03-21",
+      "grade": "校级",
+      "id": 1330,
+      "published_at": "2025-03-21 21:39:21",
+      "status": 999,
+      "title": "浙江师范大学第十三届光电设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1330"
+    },
+    "1336|浙江师范大学金相技能大赛|2025-02-19 16:39:13|999": {
+      "date": "2025-02-19",
+      "grade": "校级",
+      "id": 1336,
+      "published_at": "2025-02-19 16:39:13",
+      "status": 999,
+      "title": "浙江师范大学金相技能大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1336"
+    },
+    "1352|浙江师范大学机器人大赛暨RoboCup机器人世界杯中国赛|2025-05-26 11:09:30|999": {
+      "date": "2025-05-26",
+      "grade": "校级",
+      "id": 1352,
+      "published_at": "2025-05-26 11:09:30",
+      "status": 999,
+      "title": "浙江师范大学机器人大赛暨RoboCup机器人世界杯中国赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1352"
+    },
+    "1363|“大唐杯”浙江省大学生新一代信息通信技术大赛|2024-12-12 09:41:46|999": {
+      "date": "2024-12-12",
+      "grade": "省级",
+      "id": 1363,
+      "published_at": "2024-12-12 09:41:46",
+      "status": 999,
+      "title": "“大唐杯”浙江省大学生新一代信息通信技术大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1363"
+    },
+    "1364|“大唐杯”浙江师范大学新一代信息通信技术大赛|2025-12-29 00:00:14|999": {
+      "date": "2025-12-29",
+      "grade": "校级",
+      "id": 1364,
+      "published_at": "2025-12-29 00:00:14",
+      "status": 999,
+      "title": "“大唐杯”浙江师范大学新一代信息通信技术大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1364"
+    },
+    "1369|浙江省大学生嵌入式芯片与系统设计竞赛|2025-03-12 10:29:28|999": {
+      "date": "2025-03-12",
+      "grade": "省级",
+      "id": 1369,
+      "published_at": "2025-03-12 10:29:28",
+      "status": 999,
+      "title": "浙江省大学生嵌入式芯片与系统设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1369"
+    },
+    "136|浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛|2024-08-14 12:46:59|999": {
+      "date": "2024-08-14",
+      "grade": "校级",
+      "id": 136,
+      "published_at": "2024-08-14 12:46:59",
+      "status": 999,
+      "title": "浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=136"
+    },
+    "1379|浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛|2025-04-11 14:12:13|999": {
+      "date": "2025-04-11",
+      "grade": "校级",
+      "id": 1379,
+      "published_at": "2025-04-11 14:12:13",
+      "status": 999,
+      "title": "浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1379"
+    },
+    "1385|浙江师范大学智能机器人创意大赛|2025-04-01 09:33:42|999": {
+      "date": "2025-04-01",
+      "grade": "校级",
+      "id": 1385,
+      "published_at": "2025-04-01 09:33:42",
+      "status": 999,
+      "title": "浙江师范大学智能机器人创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1385"
+    },
+    "1389|浙江省大学生统计调查方案设计竞赛|2024-12-09 09:41:10|999": {
+      "date": "2024-12-09",
+      "grade": "省级",
+      "id": 1389,
+      "published_at": "2024-12-09 09:41:10",
+      "status": 999,
+      "title": "浙江省大学生统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1389"
+    },
+    "1393|浙江师范大学心理学专业本科生创新创业论坛|2025-02-18 11:21:10|999": {
+      "date": "2025-02-18",
+      "grade": "校级",
+      "id": 1393,
+      "published_at": "2025-02-18 11:21:10",
+      "status": 999,
+      "title": "浙江师范大学心理学专业本科生创新创业论坛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1393"
+    },
+    "1397|浙江师范大学自制教具竞赛|2025-03-11 14:46:29|999": {
+      "date": "2025-03-11",
+      "grade": "校级",
+      "id": 1397,
+      "published_at": "2025-03-11 14:46:29",
+      "status": 999,
+      "title": "浙江师范大学自制教具竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1397"
+    },
+    "1437|浙江师范大学“学宪法 讲宪法”活动|2026-07-03 22:13:09|999": {
+      "date": "2026-07-03",
+      "grade": "校级",
+      "id": 1437,
+      "published_at": "2026-07-03 22:13:09",
+      "status": 999,
+      "title": "浙江师范大学“学宪法 讲宪法”活动",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1437"
+    },
+    "1443|浙江师范大学交通科技大赛|2026-06-09 16:08:18|999": {
+      "date": "2026-06-09",
+      "grade": "校级",
+      "id": 1443,
+      "published_at": "2026-06-09 16:08:18",
+      "status": 999,
+      "title": "浙江师范大学交通科技大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1443"
+    },
+    "1447|浙江省大学生法律职业能力竞赛|2026-04-10 14:55:03|999": {
+      "date": "2026-04-10",
+      "grade": "省级",
+      "id": 1447,
+      "published_at": "2026-04-10 14:55:03",
+      "status": 999,
+      "title": "浙江省大学生法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1447"
+    },
+    "1448|浙江师范大学法律职业能力竞赛|2026-04-10 14:51:00|999": {
+      "date": "2026-04-10",
+      "grade": "校级",
+      "id": 1448,
+      "published_at": "2026-04-10 14:51:00",
+      "status": 999,
+      "title": "浙江师范大学法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1448"
+    },
+    "1450|浙江师范大学数智创意作品设计竞赛|2026-07-16 17:58:13|999": {
+      "date": "2026-07-16",
+      "grade": "校级",
+      "id": 1450,
+      "published_at": "2026-07-16 17:58:13",
+      "status": 999,
+      "title": "浙江师范大学数智创意作品设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1450"
+    },
+    "1453|浙江省大学生统计调查方案设计竞赛|2026-11-03 11:32:21|999": {
+      "date": "2026-11-03",
+      "grade": "省级",
+      "id": 1453,
+      "published_at": "2026-11-03 11:32:21",
+      "status": 999,
+      "title": "浙江省大学生统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1453"
+    },
+    "1454|浙江师范大学统计调查方案设计竞赛|2026-12-02 11:33:39|999": {
+      "date": "2026-12-02",
+      "grade": "校级",
+      "id": 1454,
+      "published_at": "2026-12-02 11:33:39",
+      "status": 999,
+      "title": "浙江师范大学统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1454"
+    },
+    "1455|浙江省大学生财会信息化竞赛|2026-09-14 17:54:25|999": {
+      "date": "2026-09-14",
+      "grade": "省级",
+      "id": 1455,
+      "published_at": "2026-09-14 17:54:25",
+      "status": 999,
+      "title": "浙江省大学生财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1455"
+    },
+    "1456|浙江师范大学财会信息化竞赛|2026-08-30 15:37:22|999": {
+      "date": "2026-08-30",
+      "grade": "校级",
+      "id": 1456,
+      "published_at": "2026-08-30 15:37:22",
+      "status": 999,
+      "title": "浙江师范大学财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1456"
+    },
+    "1464|浙江师范大学经济管理案例竞赛|2026-05-06 19:48:40|999": {
+      "date": "2026-05-06",
+      "grade": "校级",
+      "id": 1464,
+      "published_at": "2026-05-06 19:48:40",
+      "status": 999,
+      "title": "浙江师范大学经济管理案例竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1464"
+    },
+    "1466|浙江师范大学证券投资竞赛|2026-04-13 10:51:58|999": {
+      "date": "2026-04-13",
+      "grade": "校级",
+      "id": 1466,
+      "published_at": "2026-04-13 10:51:58",
+      "status": 999,
+      "title": "浙江师范大学证券投资竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1466"
+    },
+    "1470|“卡尔·马克思杯”浙江师范大学理论知识竞赛|2026-11-06 17:24:42|999": {
+      "date": "2026-11-06",
+      "grade": "校级",
+      "id": 1470,
+      "published_at": "2026-11-06 17:24:42",
+      "status": 999,
+      "title": "“卡尔·马克思杯”浙江师范大学理论知识竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1470"
+    },
+    "1472|2026年浙江师范大学乡村振兴创意大赛|2026-08-25 21:31:17|999": {
+      "date": "2026-08-25",
+      "grade": "校级",
+      "id": 1472,
+      "published_at": "2026-08-25 21:31:17",
+      "status": 999,
+      "title": "2026年浙江师范大学乡村振兴创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1472"
+    },
+    "1474|浙江师范大学环境生态科技创新大赛|2026-07-13 17:18:55|999": {
+      "date": "2026-07-13",
+      "grade": "校级",
+      "id": 1474,
+      "published_at": "2026-07-13 17:18:55",
+      "status": 999,
+      "title": "浙江师范大学环境生态科技创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1474"
+    },
+    "1491|浙江省大学生运动会比赛|2026-11-24 11:49:40|100": {
+      "date": "2026-11-24",
+      "grade": "省级",
+      "id": 1491,
+      "published_at": "2026-11-24 11:49:40",
+      "status": 100,
+      "title": "浙江省大学生运动会比赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1491"
+    },
+    "1494|浙江省大学生锦标赛|2026-11-30 14:29:37|100": {
+      "date": "2026-11-30",
+      "grade": "省级",
+      "id": 1494,
+      "published_at": "2026-11-30 14:29:37",
+      "status": 100,
+      "title": "浙江省大学生锦标赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1494"
+    },
+    "1496|浙江省大学生化学竞赛|2026-04-04 09:55:17|999": {
+      "date": "2026-04-04",
+      "grade": "省级",
+      "id": 1496,
+      "published_at": "2026-04-04 09:55:17",
+      "status": 999,
+      "title": "浙江省大学生化学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1496"
+    },
+    "1497|浙江师范大学第十八届大学生化学竞赛|2026-04-04 09:39:56|999": {
+      "date": "2026-04-04",
+      "grade": "校级",
+      "id": 1497,
+      "published_at": "2026-04-04 09:39:56",
+      "status": 999,
+      "title": "浙江师范大学第十八届大学生化学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1497"
+    },
+    "1513|浙江师范大学心理学专业本科生创新创业论坛|2026-05-06 16:18:25|999": {
+      "date": "2026-05-06",
+      "grade": "校级",
+      "id": 1513,
+      "published_at": "2026-05-06 16:18:25",
+      "status": 999,
+      "title": "浙江师范大学心理学专业本科生创新创业论坛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1513"
+    },
+    "1534|浙江师范大学化学实验创新设计大赛|2026-09-18 15:11:09|999": {
+      "date": "2026-09-18",
+      "grade": "校级",
+      "id": 1534,
+      "published_at": "2026-09-18 15:11:09",
+      "status": 999,
+      "title": "浙江师范大学化学实验创新设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1534"
+    },
+    "1552|浙江师范大学统计建模大赛|2026-04-02 14:13:58|999": {
+      "date": "2026-04-02",
+      "grade": "校级",
+      "id": 1552,
+      "published_at": "2026-04-02 14:13:58",
+      "status": 999,
+      "title": "浙江师范大学统计建模大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1552"
+    },
+    "157|iCAN浙江师范大学大学生创新创业大赛|2024-07-18 11:28:01|999": {
+      "date": "2024-07-18",
+      "grade": "校级",
+      "id": 157,
+      "published_at": "2024-07-18 11:28:01",
+      "status": 999,
+      "title": "iCAN浙江师范大学大学生创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=157"
+    },
+    "1582|“科云杯”浙江师范大学财会职业能力大赛|2026-09-14 17:21:39|999": {
+      "date": "2026-09-14",
+      "grade": "校级",
+      "id": 1582,
+      "published_at": "2026-09-14 17:21:39",
+      "status": 999,
+      "title": "“科云杯”浙江师范大学财会职业能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1582"
+    },
+    "160|“工行杯”浙江师范大学大学生金融科技创新大赛|2024-10-30 11:32:27|999": {
+      "date": "2024-10-30",
+      "grade": "校级",
+      "id": 160,
+      "published_at": "2024-10-30 11:32:27",
+      "status": 999,
+      "title": "“工行杯”浙江师范大学大学生金融科技创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=160"
+    },
+    "166|第一届浙江师范大学跨文化能力大赛|2024-06-19 17:10:03|999": {
+      "date": "2024-06-19",
+      "grade": "校级",
+      "id": 166,
+      "published_at": "2024-06-19 17:10:03",
+      "status": 999,
+      "title": "第一届浙江师范大学跨文化能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=166"
+    },
+    "1684|浙江师范大学电子商务“创新、创意及创业”挑战赛|2026-04-08 13:36:39|100": {
+      "date": "2026-04-08",
+      "grade": "校级",
+      "id": 1684,
+      "published_at": "2026-04-08 13:36:39",
+      "status": 100,
+      "title": "浙江师范大学电子商务“创新、创意及创业”挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1684"
+    },
+    "1692|浙江省大学生外语能力大赛|2026-07-21 12:35:58|100": {
+      "date": "2026-07-21",
+      "grade": "省级",
+      "id": 1692,
+      "published_at": "2026-07-21 12:35:58",
+      "status": 100,
+      "title": "浙江省大学生外语能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1692"
+    },
+    "1693|浙江师范大学外语能力大赛|2026-09-17 10:59:15|100": {
+      "date": "2026-09-17",
+      "grade": "校级",
+      "id": 1693,
+      "published_at": "2026-09-17 10:59:15",
+      "status": 100,
+      "title": "浙江师范大学外语能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1693"
+    },
+    "1696|两岸新锐设计竞赛·华灿奖浙江师范大学校赛|2026-09-14 15:21:50|999": {
+      "date": "2026-09-14",
+      "grade": "校级",
+      "id": 1696,
+      "published_at": "2026-09-14 15:21:50",
+      "status": 999,
+      "title": "两岸新锐设计竞赛·华灿奖浙江师范大学校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1696"
+    },
+    "1708|浙江师范大学市场调查与分析大赛|2026-04-20 15:03:21|999": {
+      "date": "2026-04-20",
+      "grade": "校级",
+      "id": 1708,
+      "published_at": "2026-04-20 15:03:21",
+      "status": 999,
+      "title": "浙江师范大学市场调查与分析大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1708"
+    },
+    "170|第十一届浙江师范大学自制教具竞赛|2024-06-17 20:21:15|999": {
+      "date": "2024-06-17",
+      "grade": "校级",
+      "id": 170,
+      "published_at": "2024-06-17 20:21:15",
+      "status": 999,
+      "title": "第十一届浙江师范大学自制教具竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=170"
+    },
+    "1710|浙江省先进成图技术与产品信息建模创新大赛|2026-08-22 15:20:52|999": {
+      "date": "2026-08-22",
+      "grade": "省级",
+      "id": 1710,
+      "published_at": "2026-08-22 15:20:52",
+      "status": 999,
+      "title": "浙江省先进成图技术与产品信息建模创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1710"
+    },
+    "1711|浙江师范大学先进成图技术与产品信息建模创新大赛|2026-04-02 11:59:05|999": {
+      "date": "2026-04-02",
+      "grade": "校级",
+      "id": 1711,
+      "published_at": "2026-04-02 11:59:05",
+      "status": 999,
+      "title": "浙江师范大学先进成图技术与产品信息建模创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1711"
+    },
+    "1720|浙江师范大学服务外包创新创业大赛|2026-09-09 19:55:46|999": {
+      "date": "2026-09-09",
+      "grade": "校级",
+      "id": 1720,
+      "published_at": "2026-09-09 19:55:46",
+      "status": 999,
+      "title": "浙江师范大学服务外包创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1720"
+    },
+    "1761|浙江师范大学机器人大赛暨RoboCup机器人世界杯中国赛——校赛|2026-06-14 16:53:29|999": {
+      "date": "2026-06-14",
+      "grade": "校级",
+      "id": 1761,
+      "published_at": "2026-06-14 16:53:29",
+      "status": 999,
+      "title": "浙江师范大学机器人大赛暨RoboCup机器人世界杯中国赛——校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1761"
+    },
+    "1779|浙江师范大学嵌入式芯片与系统设计竞赛|2026-04-14 22:23:04|999": {
+      "date": "2026-04-14",
+      "grade": "校级",
+      "id": 1779,
+      "published_at": "2026-04-14 22:23:04",
+      "status": 999,
+      "title": "浙江师范大学嵌入式芯片与系统设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1779"
+    },
+    "1782|第二十一届浙江师范大学生命科学竞赛（CULSC）|2026-10-24 20:49:33|999": {
+      "date": "2026-10-24",
+      "grade": "校级",
+      "id": 1782,
+      "published_at": "2026-10-24 20:49:33",
+      "status": 999,
+      "title": "第二十一届浙江师范大学生命科学竞赛（CULSC）",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1782"
+    },
+    "1797|浙江师范大学智能机器人创意大赛|2026-04-13 09:35:50|999": {
+      "date": "2026-04-13",
+      "grade": "校级",
+      "id": 1797,
+      "published_at": "2026-04-13 09:35:50",
+      "status": 999,
+      "title": "浙江师范大学智能机器人创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1797"
+    },
+    "1812|2026年浙江师范大学iCAN大学生创新创业大赛|2026-07-07 10:42:05|999": {
+      "date": "2026-07-07",
+      "grade": "校级",
+      "id": 1812,
+      "published_at": "2026-07-07 10:42:05",
+      "status": 999,
+      "title": "2026年浙江师范大学iCAN大学生创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1812"
+    },
+    "1815|“工行杯”浙江师范大学大学生金融科技创新大赛|2026-08-22 16:38:10|999": {
+      "date": "2026-08-22",
+      "grade": "校级",
+      "id": 1815,
+      "published_at": "2026-08-22 16:38:10",
+      "status": 999,
+      "title": "“工行杯”浙江师范大学大学生金融科技创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1815"
+    },
+    "1818|浙江师范大学中华经典诵写讲大赛|2026-04-17 08:31:50|999": {
+      "date": "2026-04-17",
+      "grade": "校级",
+      "id": 1818,
+      "published_at": "2026-04-17 08:31:50",
+      "status": 999,
+      "title": "浙江师范大学中华经典诵写讲大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1818"
+    },
+    "1821|“外教社杯”浙江师范大学学生跨文化能力大赛|2026-07-02 16:39:00|999": {
+      "date": "2026-07-02",
+      "grade": "校级",
+      "id": 1821,
+      "published_at": "2026-07-02 16:39:00",
+      "status": 999,
+      "title": "“外教社杯”浙江师范大学学生跨文化能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1821"
+    },
+    "1823|浙江省国际大学生创新大赛|2026-11-30 15:34:19|999": {
+      "date": "2026-11-30",
+      "grade": "省级",
+      "id": 1823,
+      "published_at": "2026-11-30 15:34:19",
+      "status": 999,
+      "title": "浙江省国际大学生创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1823"
+    },
+    "1829|浙江省第十五届“挑战杯”大学生创业计划竞赛|2026-06-26 11:43:37|100": {
+      "date": "2026-06-26",
+      "grade": "省级",
+      "id": 1829,
+      "published_at": "2026-06-26 11:43:37",
+      "status": 100,
+      "title": "浙江省第十五届“挑战杯”大学生创业计划竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1829"
+    },
+    "1833|浙江师范大学“同梦杯”数学建模竞赛|2026-04-30 15:49:33|999": {
+      "date": "2026-04-30",
+      "grade": "校级",
+      "id": 1833,
+      "published_at": "2026-04-30 15:49:33",
+      "status": 999,
+      "title": "浙江师范大学“同梦杯”数学建模竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1833"
+    },
+    "1836|浙江师范大学电子设计竞赛|2026-08-30 10:56:33|999": {
+      "date": "2026-08-30",
+      "grade": "校级",
+      "id": 1836,
+      "published_at": "2026-08-30 10:56:33",
+      "status": 999,
+      "title": "浙江师范大学电子设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1836"
+    },
+    "183|全国高校计算机能力挑战赛|2024-09-06 16:27:31|999": {
+      "date": "2024-09-06",
+      "grade": "国家级",
+      "id": 183,
+      "published_at": "2024-09-06 16:27:31",
+      "status": 999,
+      "title": "全国高校计算机能力挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=183"
+    },
+    "1847|浙江师范大学大学生新文科实践创新大赛|2026-07-15 17:09:30|999": {
+      "date": "2026-07-15",
+      "grade": "校级",
+      "id": 1847,
+      "published_at": "2026-07-15 17:09:30",
+      "status": 999,
+      "title": "浙江师范大学大学生新文科实践创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1847"
+    },
+    "1850|浙江师范大学医学创新大赛暨“一带一路”国际竞赛|2026-04-23 10:48:55|999": {
+      "date": "2026-04-23",
+      "grade": "校级",
+      "id": 1850,
+      "published_at": "2026-04-23 10:48:55",
+      "status": 999,
+      "title": "浙江师范大学医学创新大赛暨“一带一路”国际竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1850"
+    },
+    "1861|浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛|2026-04-11 09:23:15|100": {
+      "date": "2026-04-11",
+      "grade": "校级",
+      "id": 1861,
+      "published_at": "2026-04-11 09:23:15",
+      "status": 100,
+      "title": "浙江师范大学商业精英挑战赛-①品牌策划竞赛、②会展专业、创新创业实践竞赛、③国际贸易竞赛、④创新创业竞赛、⑤会计与商业管理案例竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1861"
+    },
+    "1863|智慧教与学大赛校赛|2026-06-24 16:06:21|999": {
+      "date": "2026-06-24",
+      "grade": "校级",
+      "id": 1863,
+      "published_at": "2026-06-24 16:06:21",
+      "status": 999,
+      "title": "智慧教与学大赛校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1863"
+    },
+    "19|第二十二届浙江师范大学机械设计竞赛|2024-11-21 22:51:18|999": {
+      "date": "2024-11-21",
+      "grade": "校级",
+      "id": 19,
+      "published_at": "2024-11-21 22:51:18",
+      "status": 999,
+      "title": "第二十二届浙江师范大学机械设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=19"
+    },
+    "224|浙江师范大学“学宪法 讲宪法”活动|2024-08-08 12:58:19|999": {
+      "date": "2024-08-08",
+      "grade": "校级",
+      "id": 224,
+      "published_at": "2024-08-08 12:58:19",
+      "status": 999,
+      "title": "浙江师范大学“学宪法 讲宪法”活动",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=224"
+    },
+    "230|浙江师范大学交通科技大赛|2024-12-03 14:36:33|999": {
+      "date": "2024-12-03",
+      "grade": "校级",
+      "id": 230,
+      "published_at": "2024-12-03 14:36:33",
+      "status": 999,
+      "title": "浙江师范大学交通科技大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=230"
+    },
+    "238|浙江省大学生数学竞赛|2024-09-14 09:54:46|999": {
+      "date": "2024-09-14",
+      "grade": "省级",
+      "id": 238,
+      "published_at": "2024-09-14 09:54:46",
+      "status": 999,
+      "title": "浙江省大学生数学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=238"
+    },
+    "244|浙江省大学生程序设计竞赛|2024-06-29 09:11:32|999": {
+      "date": "2024-06-29",
+      "grade": "省级",
+      "id": 244,
+      "published_at": "2024-06-29 09:11:32",
+      "status": 999,
+      "title": "浙江省大学生程序设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=244"
+    },
+    "31|第十一届浙江师范大学智能汽车竞赛|2024-06-17 20:23:17|999": {
+      "date": "2024-06-17",
+      "grade": "校级",
+      "id": 31,
+      "published_at": "2024-06-17 20:23:17",
+      "status": 999,
+      "title": "第十一届浙江师范大学智能汽车竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=31"
+    },
+    "338|第九届浙江师范大学数智化企业经营沙盘大赛|2024-06-17 20:24:33|999": {
+      "date": "2024-06-17",
+      "grade": "校级",
+      "id": 338,
+      "published_at": "2024-06-17 20:24:33",
+      "status": 999,
+      "title": "第九届浙江师范大学数智化企业经营沙盘大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=338"
+    },
+    "349|“科云杯”浙江省大学生财会职业能力大赛|2024-10-11 16:32:53|999": {
+      "date": "2024-10-11",
+      "grade": "省级",
+      "id": 349,
+      "published_at": "2024-10-11 16:32:53",
+      "status": 999,
+      "title": "“科云杯”浙江省大学生财会职业能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=349"
+    },
+    "34|浙江师范大学电子商务“创新、创意及创业”挑战赛|2024-07-27 17:03:51|999": {
+      "date": "2024-07-27",
+      "grade": "校级",
+      "id": 34,
+      "published_at": "2024-07-27 17:03:51",
+      "status": 999,
+      "title": "浙江师范大学电子商务“创新、创意及创业”挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=34"
+    },
+    "350|“科云杯”浙江师范大学财会职业能力大赛|2024-08-28 14:54:03|999": {
+      "date": "2024-08-28",
+      "grade": "校级",
+      "id": 350,
+      "published_at": "2024-08-28 14:54:03",
+      "status": 999,
+      "title": "“科云杯”浙江师范大学财会职业能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=350"
+    },
+    "355|浙江省大学生化工设计竞赛|2024-08-28 09:24:16|999": {
+      "date": "2024-08-28",
+      "grade": "省级",
+      "id": 355,
+      "published_at": "2024-08-28 09:24:16",
+      "status": 999,
+      "title": "浙江省大学生化工设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=355"
+    },
+    "357|浙江省大学生法律职业能力竞赛|2024-10-09 11:47:06|999": {
+      "date": "2024-10-09",
+      "grade": "省级",
+      "id": 357,
+      "published_at": "2024-10-09 11:47:06",
+      "status": 999,
+      "title": "浙江省大学生法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=357"
+    },
+    "358|浙江师范大学法律职业能力竞赛|2024-10-09 11:08:29|999": {
+      "date": "2024-10-09",
+      "grade": "校级",
+      "id": 358,
+      "published_at": "2024-10-09 11:08:29",
+      "status": 999,
+      "title": "浙江师范大学法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=358"
+    },
+    "360|浙江师范大学多媒体作品设计竞赛|2024-06-21 15:23:12|999": {
+      "date": "2024-06-21",
+      "grade": "校级",
+      "id": 360,
+      "published_at": "2024-06-21 15:23:12",
+      "status": 999,
+      "title": "浙江师范大学多媒体作品设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=360"
+    },
+    "364|浙江师范大学职业生涯规划大赛|2024-10-30 16:34:03|999": {
+      "date": "2024-10-30",
+      "grade": "校级",
+      "id": 364,
+      "published_at": "2024-10-30 16:34:03",
+      "status": 999,
+      "title": "浙江师范大学职业生涯规划大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=364"
+    },
+    "368|第十三届浙江师范大学统计调查方案设计竞赛|2024-09-26 17:04:42|999": {
+      "date": "2024-09-26",
+      "grade": "校级",
+      "id": 368,
+      "published_at": "2024-09-26 17:04:42",
+      "status": 999,
+      "title": "第十三届浙江师范大学统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=368"
+    },
+    "369|浙江省大学生财会信息化竞赛|2024-08-20 19:53:16|999": {
+      "date": "2024-08-20",
+      "grade": "省级",
+      "id": 369,
+      "published_at": "2024-08-20 19:53:16",
+      "status": 999,
+      "title": "浙江省大学生财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=369"
+    },
+    "370|浙江师范大学财会信息化竞赛|2024-08-20 20:25:23|999": {
+      "date": "2024-08-20",
+      "grade": "校级",
+      "id": 370,
+      "published_at": "2024-08-20 20:25:23",
+      "status": 999,
+      "title": "浙江师范大学财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=370"
+    },
+    "372|浙江师范大学摄影竞赛|2024-07-01 22:19:18|999": {
+      "date": "2024-07-01",
+      "grade": "校级",
+      "id": 372,
+      "published_at": "2024-07-01 22:19:18",
+      "status": 999,
+      "title": "浙江师范大学摄影竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=372"
+    },
+    "37|浙江师范大学大学生工程实践与创新能力大赛|2024-09-11 16:19:06|999": {
+      "date": "2024-09-11",
+      "grade": "校级",
+      "id": 37,
+      "published_at": "2024-09-11 16:19:06",
+      "status": 999,
+      "title": "浙江师范大学大学生工程实践与创新能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=37"
+    },
+    "380|浙江师范大学证券投资竞赛|2024-06-28 12:13:46|999": {
+      "date": "2024-06-28",
+      "grade": "校级",
+      "id": 380,
+      "published_at": "2024-06-28 12:13:46",
+      "status": 999,
+      "title": "浙江师范大学证券投资竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=380"
+    },
+    "381|浙江省大学生广告创意设计竞赛|2024-08-28 09:45:55|999": {
+      "date": "2024-08-28",
+      "grade": "省级",
+      "id": 381,
+      "published_at": "2024-08-28 09:45:55",
+      "status": 999,
+      "title": "浙江省大学生广告创意设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=381"
+    },
+    "385|“卡尔·马克思杯”浙江省大学生理论知识竞赛|2025-02-17 14:52:04|999": {
+      "date": "2025-02-17",
+      "grade": "省级",
+      "id": 385,
+      "published_at": "2025-02-17 14:52:04",
+      "status": 999,
+      "title": "“卡尔·马克思杯”浙江省大学生理论知识竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=385"
+    },
+    "386|校第六届“卡尔·马克思杯”大学生理论知识竞赛|2024-12-18 11:01:49|999": {
+      "date": "2024-12-18",
+      "grade": "校级",
+      "id": 386,
+      "published_at": "2024-12-18 11:01:49",
+      "status": 999,
+      "title": "校第六届“卡尔·马克思杯”大学生理论知识竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=386"
+    },
+    "390|浙江师范大学环境生态科技创新大赛|2024-08-17 23:06:38|999": {
+      "date": "2024-08-17",
+      "grade": "校级",
+      "id": 390,
+      "published_at": "2024-08-17 23:06:38",
+      "status": 999,
+      "title": "浙江师范大学环境生态科技创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=390"
+    },
+    "394|浙江师范大学会展策划创意大赛|2024-09-27 21:57:49|999": {
+      "date": "2024-09-27",
+      "grade": "校级",
+      "id": 394,
+      "published_at": "2024-09-27 21:57:49",
+      "status": 999,
+      "title": "浙江师范大学会展策划创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=394"
+    },
+    "396|浙江师范大学金融创新大赛|2024-06-24 19:21:41|999": {
+      "date": "2024-06-24",
+      "grade": "校级",
+      "id": 396,
+      "published_at": "2024-06-24 19:21:41",
+      "status": 999,
+      "title": "浙江师范大学金融创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=396"
+    },
+    "402|浙江师范大学公共管理案例大赛|2024-07-22 17:15:58|999": {
+      "date": "2024-07-22",
+      "grade": "校级",
+      "id": 402,
+      "published_at": "2024-07-22 17:15:58",
+      "status": 999,
+      "title": "浙江师范大学公共管理案例大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=402"
+    },
+    "414|浙江省大学生锦标赛|2024-12-09 10:42:29|999": {
+      "date": "2024-12-09",
+      "grade": "省级",
+      "id": 414,
+      "published_at": "2024-12-09 10:42:29",
+      "status": 999,
+      "title": "浙江省大学生锦标赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=414"
+    },
+    "463|浙江省大学生化学竞赛|2024-08-15 22:51:01|999": {
+      "date": "2024-08-15",
+      "grade": "省级",
+      "id": 463,
+      "published_at": "2024-08-15 22:51:01",
+      "status": 999,
+      "title": "浙江省大学生化学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=463"
+    },
+    "46|两岸新锐设计竞赛·华灿奖浙江师范大学校赛|2024-09-06 09:12:07|999": {
+      "date": "2024-09-06",
+      "grade": "校级",
+      "id": 46,
+      "published_at": "2024-09-06 09:12:07",
+      "status": 999,
+      "title": "两岸新锐设计竞赛·华灿奖浙江师范大学校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=46"
+    },
+    "53|全国大学生市场调查与分析大赛|2024-06-24 15:36:11|999": {
+      "date": "2024-06-24",
+      "grade": "国家级",
+      "id": 53,
+      "published_at": "2024-06-24 15:36:11",
+      "status": 999,
+      "title": "全国大学生市场调查与分析大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=53"
+    },
+    "65|中国大学生服务外包创新创业大赛|2024-08-05 10:20:56|999": {
+      "date": "2024-08-05",
+      "grade": "国家级",
+      "id": 65,
+      "published_at": "2024-08-05 10:20:56",
+      "status": 999,
+      "title": "中国大学生服务外包创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=65"
+    },
+    "699|浙江省国际大学生创新大赛|2024-08-01 15:03:25|999": {
+      "date": "2024-08-01",
+      "grade": "省级",
+      "id": 699,
+      "published_at": "2024-08-01 15:03:25",
+      "status": 999,
+      "title": "浙江省国际大学生创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=699"
+    },
+    "69|浙江省大学生计算机设计大赛|2024-08-27 14:10:44|999": {
+      "date": "2024-08-27",
+      "grade": "省级",
+      "id": 69,
+      "published_at": "2024-08-27 14:10:44",
+      "status": 999,
+      "title": "浙江省大学生计算机设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=69"
+    },
+    "701|浙江师范大学大学生服务外包创新应用竞赛|2024-08-17 11:51:19|999": {
+      "date": "2024-08-17",
+      "grade": "校级",
+      "id": 701,
+      "published_at": "2024-08-17 11:51:19",
+      "status": 999,
+      "title": "浙江师范大学大学生服务外包创新应用竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=701"
+    },
+    "706|中国大学生服务外包创新创业大赛区域赛|2024-09-05 08:29:45|999": {
+      "date": "2024-09-05",
+      "grade": "竞赛条目",
+      "id": 706,
+      "published_at": "2024-09-05 08:29:45",
+      "status": 999,
+      "title": "中国大学生服务外包创新创业大赛区域赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=706"
+    },
+    "708|浙江省数字媒体科技作品及创意竞赛|2024-09-12 15:07:46|999": {
+      "date": "2024-09-12",
+      "grade": "省级",
+      "id": 708,
+      "published_at": "2024-09-12 15:07:46",
+      "status": 999,
+      "title": "浙江省数字媒体科技作品及创意竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=708"
+    },
+    "709|浙江师范大学数字媒体科技作品及创意竞赛|2024-09-12 14:58:26|999": {
+      "date": "2024-09-12",
+      "grade": "校级",
+      "id": 709,
+      "published_at": "2024-09-12 14:58:26",
+      "status": 999,
+      "title": "浙江师范大学数字媒体科技作品及创意竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=709"
+    },
+    "70|浙江师范大学计算机设计大赛|2024-08-27 14:07:29|999": {
+      "date": "2024-08-27",
+      "grade": "校级",
+      "id": 70,
+      "published_at": "2024-08-27 14:07:29",
+      "status": 999,
+      "title": "浙江师范大学计算机设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=70"
+    },
+    "711|2021级毕业班学生校赛获奖收集（用于申请创新学分）|2024-09-26 19:14:14|999": {
+      "date": "2024-09-26",
+      "grade": "校级",
+      "id": 711,
+      "published_at": "2024-09-26 19:14:14",
+      "status": 999,
+      "title": "2021级毕业班学生校赛获奖收集（用于申请创新学分）",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=711"
+    },
+    "714|浙江师范大学第六届大学生市场调查与分析大赛选拔赛|2025-02-20 10:49:01|999": {
+      "date": "2025-02-20",
+      "grade": "校级",
+      "id": 714,
+      "published_at": "2025-02-20 10:49:01",
+      "status": 999,
+      "title": "浙江师范大学第六届大学生市场调查与分析大赛选拔赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=714"
+    },
+    "716|第十七届浙江省大学生生命科学竞赛（CULSC）|2024-12-17 16:42:02|999": {
+      "date": "2024-12-17",
+      "grade": "省级",
+      "id": 716,
+      "published_at": "2024-12-17 16:42:02",
+      "status": 999,
+      "title": "第十七届浙江省大学生生命科学竞赛（CULSC）",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=716"
+    },
+    "717|浙江师范大学第二十届生命科学竞赛（CULSC）|2025-09-30 15:56:57|999": {
+      "date": "2025-09-30",
+      "grade": "校级",
+      "id": 717,
+      "published_at": "2025-09-30 15:56:57",
+      "status": 999,
+      "title": "浙江师范大学第二十届生命科学竞赛（CULSC）",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=717"
+    },
+    "720|浙江师范大学大学生新文科实践创新大赛|2024-12-06 18:04:15|999": {
+      "date": "2024-12-06",
+      "grade": "校级",
+      "id": 720,
+      "published_at": "2024-12-06 18:04:15",
+      "status": 999,
+      "title": "浙江师范大学大学生新文科实践创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=720"
+    },
+    "722|蓝桥杯浙江省软件和信息技术专业人才大赛|2024-10-20 17:45:55|999": {
+      "date": "2024-10-20",
+      "grade": "省级",
+      "id": 722,
+      "published_at": "2024-10-20 17:45:55",
+      "status": 999,
+      "title": "蓝桥杯浙江省软件和信息技术专业人才大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=722"
+    },
+    "725|浙江省国际大学生创新大赛|2025-07-25 12:04:31|999": {
+      "date": "2025-07-25",
+      "grade": "省级",
+      "id": 725,
+      "published_at": "2025-07-25 12:04:31",
+      "status": 999,
+      "title": "浙江省国际大学生创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=725"
+    },
+    "726|浙江师范大学国际大学生创新大赛|2024-11-27 09:25:15|999": {
+      "date": "2024-11-27",
+      "grade": "校级",
+      "id": 726,
+      "published_at": "2024-11-27 09:25:15",
+      "status": 999,
+      "title": "浙江师范大学国际大学生创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=726"
+    },
+    "728|第十九届浙江省“挑战杯”大学生课外学术科技作品竞赛|2025-08-29 21:22:28|999": {
+      "date": "2025-08-29",
+      "grade": "省级",
+      "id": 728,
+      "published_at": "2025-08-29 21:22:28",
+      "status": 999,
+      "title": "第十九届浙江省“挑战杯”大学生课外学术科技作品竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=728"
+    },
+    "735|浙江师范大学数学建模竞赛|2025-03-10 09:31:15|999": {
+      "date": "2025-03-10",
+      "grade": "校级",
+      "id": 735,
+      "published_at": "2025-03-10 09:31:15",
+      "status": 999,
+      "title": "浙江师范大学数学建模竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=735"
+    },
+    "744|浙江师范大学高校计算机能力挑战赛|2025-09-07 22:08:12|999": {
+      "date": "2025-09-07",
+      "grade": "校级",
+      "id": 744,
+      "published_at": "2025-09-07 22:08:12",
+      "status": 999,
+      "title": "浙江师范大学高校计算机能力挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=744"
+    },
+    "77|米兰设计周--中国高校设计学科师生优秀作品展|2024-08-12 14:49:56|999": {
+      "date": "2024-08-12",
+      "grade": "国家级",
+      "id": 77,
+      "published_at": "2024-08-12 14:49:56",
+      "status": 999,
+      "title": "米兰设计周--中国高校设计学科师生优秀作品展",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=77"
+    },
+    "783|浙江师范大学“学宪法 讲宪法”活动|2025-06-21 10:48:01|999": {
+      "date": "2025-06-21",
+      "grade": "校级",
+      "id": 783,
+      "published_at": "2025-06-21 10:48:01",
+      "status": 999,
+      "title": "浙江师范大学“学宪法 讲宪法”活动",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=783"
+    },
+    "793|浙江省大学生法律职业能力竞赛|2025-12-10 23:12:13|999": {
+      "date": "2025-12-10",
+      "grade": "省级",
+      "id": 793,
+      "published_at": "2025-12-10 23:12:13",
+      "status": 999,
+      "title": "浙江省大学生法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=793"
+    },
+    "794|浙江师范大学法律职业能力竞赛|2025-02-24 16:33:18|999": {
+      "date": "2025-02-24",
+      "grade": "校级",
+      "id": 794,
+      "published_at": "2025-02-24 16:33:18",
+      "status": 999,
+      "title": "浙江师范大学法律职业能力竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=794"
+    },
+    "796|浙江师范大学多媒体作品设计竞赛|2025-10-05 21:34:12|999": {
+      "date": "2025-10-05",
+      "grade": "校级",
+      "id": 796,
+      "published_at": "2025-10-05 21:34:12",
+      "status": 999,
+      "title": "浙江师范大学多媒体作品设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=796"
+    },
+    "797|第十六届浙江省大学生职业规划大赛|2025-12-10 10:19:37|999": {
+      "date": "2025-12-10",
+      "grade": "省级",
+      "id": 797,
+      "published_at": "2025-12-10 10:19:37",
+      "status": 999,
+      "title": "第十六届浙江省大学生职业规划大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=797"
+    },
+    "798|浙江师范大学第二十一届大学生职业规划大赛|2025-11-25 16:42:03|999": {
+      "date": "2025-11-25",
+      "grade": "校级",
+      "id": 798,
+      "published_at": "2025-11-25 16:42:03",
+      "status": 999,
+      "title": "浙江师范大学第二十一届大学生职业规划大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=798"
+    },
+    "799|第十四届浙江省大学生统计调查方案设计竞赛|2025-10-09 15:24:08|999": {
+      "date": "2025-10-09",
+      "grade": "省级",
+      "id": 799,
+      "published_at": "2025-10-09 15:24:08",
+      "status": 999,
+      "title": "第十四届浙江省大学生统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=799"
+    },
+    "7|“挑战杯”省大学生创业计划大赛|2024-08-02 10:49:07|999": {
+      "date": "2024-08-02",
+      "grade": "省级",
+      "id": 7,
+      "published_at": "2024-08-02 10:49:07",
+      "status": 999,
+      "title": "“挑战杯”省大学生创业计划大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=7"
+    },
+    "800|第十四届浙江师范大学统计调查方案设计竞赛|2025-10-09 15:21:31|999": {
+      "date": "2025-10-09",
+      "grade": "校级",
+      "id": 800,
+      "published_at": "2025-10-09 15:21:31",
+      "status": 999,
+      "title": "第十四届浙江师范大学统计调查方案设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=800"
+    },
+    "801|浙江省大学生财会信息化竞赛|2025-09-19 12:36:54|999": {
+      "date": "2025-09-19",
+      "grade": "省级",
+      "id": 801,
+      "published_at": "2025-09-19 12:36:54",
+      "status": 999,
+      "title": "浙江省大学生财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=801"
+    },
+    "802|浙江师范大学财会信息化竞赛|2025-07-12 13:17:02|999": {
+      "date": "2025-07-12",
+      "grade": "校级",
+      "id": 802,
+      "published_at": "2025-07-12 13:17:02",
+      "status": 999,
+      "title": "浙江师范大学财会信息化竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=802"
+    },
+    "810|浙江师范大学经济管理案例竞赛|2025-05-06 13:01:37|999": {
+      "date": "2025-05-06",
+      "grade": "校级",
+      "id": 810,
+      "published_at": "2025-05-06 13:01:37",
+      "status": 999,
+      "title": "浙江师范大学经济管理案例竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=810"
+    },
+    "812|浙江师范大学证券投资竞赛|2025-04-01 15:57:21|999": {
+      "date": "2025-04-01",
+      "grade": "校级",
+      "id": 812,
+      "published_at": "2025-04-01 15:57:21",
+      "status": 999,
+      "title": "浙江师范大学证券投资竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=812"
+    },
+    "814|浙江师范大学网络与信息安全竞赛|2025-03-03 00:06:16|999": {
+      "date": "2025-03-03",
+      "grade": "校级",
+      "id": 814,
+      "published_at": "2025-03-03 00:06:16",
+      "status": 999,
+      "title": "浙江师范大学网络与信息安全竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=814"
+    },
+    "815|第八届“卡尔·马克思杯”浙江省大学生理论知识竞赛|2026-01-20 16:54:00|999": {
+      "date": "2026-01-20",
+      "grade": "省级",
+      "id": 815,
+      "published_at": "2026-01-20 16:54:00",
+      "status": 999,
+      "title": "第八届“卡尔·马克思杯”浙江省大学生理论知识竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=815"
+    },
+    "816|校第七届“卡尔·马克思杯”大学生理论知识竞赛|2025-11-18 09:05:17|999": {
+      "date": "2025-11-18",
+      "grade": "校级",
+      "id": 816,
+      "published_at": "2025-11-18 09:05:17",
+      "status": 999,
+      "title": "校第七届“卡尔·马克思杯”大学生理论知识竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=816"
+    },
+    "818|浙江师范大学乡村振兴创意大赛|2025-09-12 10:49:25|999": {
+      "date": "2025-09-12",
+      "grade": "校级",
+      "id": 818,
+      "published_at": "2025-09-12 10:49:25",
+      "status": 999,
+      "title": "浙江师范大学乡村振兴创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=818"
+    },
+    "824|浙江师范大学会展策划创意大赛|2025-08-06 07:30:09|999": {
+      "date": "2025-08-06",
+      "grade": "校级",
+      "id": 824,
+      "published_at": "2025-08-06 07:30:09",
+      "status": 999,
+      "title": "浙江师范大学会展策划创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=824"
+    },
+    "832|浙江师范大学公共管理案例大赛|2025-06-20 11:35:59|999": {
+      "date": "2025-06-20",
+      "grade": "校级",
+      "id": 832,
+      "published_at": "2025-06-20 11:35:59",
+      "status": 999,
+      "title": "浙江师范大学公共管理案例大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=832"
+    },
+    "837|浙江省大学生运动会比赛|2025-11-17 14:41:40|999": {
+      "date": "2025-11-17",
+      "grade": "省级",
+      "id": 837,
+      "published_at": "2025-11-17 14:41:40",
+      "status": 999,
+      "title": "浙江省大学生运动会比赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=837"
+    },
+    "840|浙江省大学生锦标赛|2025-05-26 08:35:43|999": {
+      "date": "2025-05-26",
+      "grade": "省级",
+      "id": 840,
+      "published_at": "2025-05-26 08:35:43",
+      "status": 999,
+      "title": "浙江省大学生锦标赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=840"
+    },
+    "842|浙江省大学生化学竞赛|2025-04-27 15:50:19|999": {
+      "date": "2025-04-27",
+      "grade": "省级",
+      "id": 842,
+      "published_at": "2025-04-27 15:50:19",
+      "status": 999,
+      "title": "浙江省大学生化学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=842"
+    },
+    "843|浙江师范大学大学生化学竞赛|2025-04-23 14:45:26|999": {
+      "date": "2025-04-23",
+      "grade": "校级",
+      "id": 843,
+      "published_at": "2025-04-23 14:45:26",
+      "status": 999,
+      "title": "浙江师范大学大学生化学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=843"
+    },
+    "847|第十三届浙江师范大学大学生力学竞赛|2025-03-02 20:35:46|999": {
+      "date": "2025-03-02",
+      "grade": "校级",
+      "id": 847,
+      "published_at": "2025-03-02 20:35:46",
+      "status": 999,
+      "title": "第十三届浙江师范大学大学生力学竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=847"
+    },
+    "856|浙江师范大学大学生新文科实践创新大赛|2025-09-12 17:42:24|999": {
+      "date": "2025-09-12",
+      "grade": "校级",
+      "id": 856,
+      "published_at": "2025-09-12 17:42:24",
+      "status": 999,
+      "title": "浙江师范大学大学生新文科实践创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=856"
+    },
+    "859|浙江师范大学机器人及人工智能大赛|2025-04-24 16:15:16|999": {
+      "date": "2025-04-24",
+      "grade": "校级",
+      "id": 859,
+      "published_at": "2025-04-24 16:15:16",
+      "status": 999,
+      "title": "浙江师范大学机器人及人工智能大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=859"
+    },
+    "862|浙江师范大学节能减排社会实践与科技竞赛|2025-02-18 14:39:41|999": {
+      "date": "2025-02-18",
+      "grade": "校级",
+      "id": 862,
+      "published_at": "2025-02-18 14:39:41",
+      "status": 999,
+      "title": "浙江师范大学节能减排社会实践与科技竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=862"
+    },
+    "865|“21世纪杯”浙江师范大学英语演讲比赛|2025-03-12 12:29:58|999": {
+      "date": "2025-03-12",
+      "grade": "校级",
+      "id": 865,
+      "published_at": "2025-03-12 12:29:58",
+      "status": 999,
+      "title": "“21世纪杯”浙江师范大学英语演讲比赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=865"
+    },
+    "868|iCAN浙江师范大学大学生创新创业大赛|2025-06-24 15:58:35|999": {
+      "date": "2025-06-24",
+      "grade": "校级",
+      "id": 868,
+      "published_at": "2025-06-24 15:58:35",
+      "status": 999,
+      "title": "iCAN浙江师范大学大学生创新创业大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=868"
+    },
+    "871|“工行杯”浙江师范大学大学生金融科技创新大赛|2025-08-12 17:00:04|999": {
+      "date": "2025-08-12",
+      "grade": "校级",
+      "id": 871,
+      "published_at": "2025-08-12 17:00:04",
+      "status": 999,
+      "title": "“工行杯”浙江师范大学大学生金融科技创新大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=871"
+    },
+    "874|浙江师范大学中华经典诵写讲大赛|2025-01-16 12:49:34|999": {
+      "date": "2025-01-16",
+      "grade": "校级",
+      "id": 874,
+      "published_at": "2025-01-16 12:49:34",
+      "status": 999,
+      "title": "浙江师范大学中华经典诵写讲大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=874"
+    },
+    "877|“外教社杯”浙江师范大学学生跨文化能力大赛|2025-10-03 20:16:01|999": {
+      "date": "2025-10-03",
+      "grade": "校级",
+      "id": 877,
+      "published_at": "2025-10-03 20:16:01",
+      "status": 999,
+      "title": "“外教社杯”浙江师范大学学生跨文化能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=877"
+    },
+    "890|全国大学生化学实验创新设计大赛华东赛区比赛|2025-06-22 17:00:08|999": {
+      "date": "2025-06-22",
+      "grade": "省级",
+      "id": 890,
+      "published_at": "2025-06-22 17:00:08",
+      "status": 999,
+      "title": "全国大学生化学实验创新设计大赛华东赛区比赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=890"
+    },
+    "891|浙江师范大学第一届大学生化学实验创新设计大赛|2025-02-18 09:29:52|999": {
+      "date": "2025-02-18",
+      "grade": "校级",
+      "id": 891,
+      "published_at": "2025-02-18 09:29:52",
+      "status": 999,
+      "title": "浙江师范大学第一届大学生化学实验创新设计大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=891"
+    },
+    "900|2025浙江师范大学物联网设计竞赛|2025-12-11 08:20:09|999": {
+      "date": "2025-12-11",
+      "grade": "校级",
+      "id": 900,
+      "published_at": "2025-12-11 08:20:09",
+      "status": 999,
+      "title": "2025浙江师范大学物联网设计竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=900"
+    },
+    "909|浙江师范大学统计建模大赛|2025-02-19 16:42:47|999": {
+      "date": "2025-02-19",
+      "grade": "校级",
+      "id": 909,
+      "published_at": "2025-02-19 16:42:47",
+      "status": 999,
+      "title": "浙江师范大学统计建模大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=909"
+    },
+    "911|浙江省大学生能源经济学术创意大赛|2026-04-17 10:45:01|999": {
+      "date": "2026-04-17",
+      "grade": "省级",
+      "id": 911,
+      "published_at": "2026-04-17 10:45:01",
+      "status": 999,
+      "title": "浙江省大学生能源经济学术创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=911"
+    },
+    "912|第十二届全国大学生能源经济学术创意大赛浙江师范大学校赛|2025-11-05 20:53:49|999": {
+      "date": "2025-11-05",
+      "grade": "校级",
+      "id": 912,
+      "published_at": "2025-11-05 20:53:49",
+      "status": 999,
+      "title": "第十二届全国大学生能源经济学术创意大赛浙江师范大学校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=912"
+    },
+    "91|浙江师范大学金相技能大赛|2024-08-25 09:06:30|999": {
+      "date": "2024-08-25",
+      "grade": "校级",
+      "id": 91,
+      "published_at": "2024-08-25 09:06:30",
+      "status": 999,
+      "title": "浙江师范大学金相技能大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=91"
+    },
+    "927|浙江师范大学数智化企业经营沙盘大赛|2025-05-19 15:02:41|999": {
+      "date": "2025-05-19",
+      "grade": "校级",
+      "id": 927,
+      "published_at": "2025-05-19 15:02:41",
+      "status": 999,
+      "title": "浙江师范大学数智化企业经营沙盘大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=927"
+    },
+    "938|“科云杯”浙江省大学生财会职业能力大赛|2025-10-29 09:08:29|999": {
+      "date": "2025-10-29",
+      "grade": "省级",
+      "id": 938,
+      "published_at": "2025-10-29 09:08:29",
+      "status": 999,
+      "title": "“科云杯”浙江省大学生财会职业能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=938"
+    },
+    "939|“科云杯”浙江师范大学第二届财会职业能力大赛|2025-10-21 21:24:34|999": {
+      "date": "2025-10-21",
+      "grade": "校级",
+      "id": 939,
+      "published_at": "2025-10-21 21:24:34",
+      "status": 999,
+      "title": "“科云杯”浙江师范大学第二届财会职业能力大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=939"
+    },
+    "942|浙江师范大学师范生教学技能竞赛|2025-06-03 16:49:29|999": {
+      "date": "2025-06-03",
+      "grade": "校级",
+      "id": 942,
+      "published_at": "2025-06-03 16:49:29",
+      "status": 999,
+      "title": "浙江师范大学师范生教学技能竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=942"
+    },
+    "951|浙江师范大学大学生英语竞赛|2025-01-11 17:20:25|999": {
+      "date": "2025-01-11",
+      "grade": "校级",
+      "id": 951,
+      "published_at": "2025-01-11 17:20:25",
+      "status": 999,
+      "title": "浙江师范大学大学生英语竞赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=951"
+    },
+    "966|“中译国青杯”国际组织文件翻译大赛-浙江师范大学校赛|2025-04-02 14:54:20|999": {
+      "date": "2025-04-02",
+      "grade": "校级",
+      "id": 966,
+      "published_at": "2025-04-02 14:54:20",
+      "status": 999,
+      "title": "“中译国青杯”国际组织文件翻译大赛-浙江师范大学校赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=966"
+    },
+    "992|浙江省计算机应用能力与信息素养大赛|2025-03-25 11:21:48|999": {
+      "date": "2025-03-25",
+      "grade": "省级",
+      "id": 992,
+      "published_at": "2025-03-25 11:21:48",
+      "status": 999,
+      "title": "浙江省计算机应用能力与信息素养大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=992"
+    },
+    "|||100": {
+      "date": "2026-04-08",
+      "grade": "校级",
+      "id": 1684,
+      "published_at": "2026-04-08 13:36:39",
+      "status": 100,
+      "title": "浙江师范大学电子商务“创新、创意及创业”挑战赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=1684"
+    },
+    "|||999": {
+      "date": "2024-06-17",
+      "grade": "校级",
+      "id": 103,
+      "published_at": "2024-06-17 20:18:28",
+      "status": 999,
+      "title": "第一届浙江师范大学机械工程创新创意大赛",
+      "url": "https://sjcx.zjnu.edu.cn/home/competition/detail?competitionId=103"
+    }
+  }
+}
